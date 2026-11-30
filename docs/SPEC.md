@@ -113,6 +113,11 @@ The argument is drafted, sourced and published.
 - **S4.2.2 Submit manuscript** — DEAS-T24 (owner sign-off). The final export is submitted and where and when are
   recorded in the README and the ledger.
 
+### Filed after this spec was written (MAT-T478)
+Open tickets filed after the last spec pass, listed under their parent until the spec tree is rendered from the plan (M.TIX-T535).
+- Under **DEAS-T3** The argument complete
+  - DEAS-T42 (feature) Elenchus as conversation
+
 ## 5. Non-functional requirements
 - Citations APA 7, inline; no unopened source presented as verified (DEAS-LAW-1).
 - Exports are generated, never hand-edited (DEAS-LAW-3); Windows PowerShell 5.1 runs the toolkit.
@@ -134,3 +139,4 @@ The argument is drafted, sourced and published.
 |---|---|---|
 | 2026-11-30 | Specification written from README, BIBLE, RELEASE, chapters and the ticket history; built history filed as DEAS-T26..T40 | MAT-T377 |
 | 2026-11-30 | MAT-T462 source-to-sea pass: 5 renamed, 0 buckets dissolved, 2 requires added (DEAS-T23 requires DT-T2; DEAS-T21 requires DEAS-T43), 1 platform re-point (exports through Dissertation.Tools) | MAT-T475 |
+| 2026-11-30 | MAT-T478 spec drift repaired: 1 open tickets filed after the spec listed in section 4 | MAT-T478 |
