@@ -23,14 +23,14 @@ _Nothing recorded yet._
 |---|---|---|---|---|---|
 | DEAS-T1 | 2026-11-22 | docs | closed | Start the permanent ticket log in the ticket database | — |
 | DEAS-T2 | 2026-11-24 | fix | wont-do | Hunt the whole repo for real bugs with no time limit and fix every confirmed one | portfolio reset: open-ended bughunt, out of scope |
-| DEAS-T3 | 2026-11-27 | feature | open | Chapters 7 and 8 drafted in full, and the abstract and front matter describe the finished manuscript | — |
-| DEAS-T4 | 2026-11-27 | feature | open | Research notes live in this repo, Appendix A open items are closed or stated as limitations, and one whole-manuscript review pass is recorded | — |
-| DEAS-T5 | 2026-11-27 | feature | open | Program or venue chosen, manuscript formatted to its rules, exported, published and submitted | — |
+| DEAS-T3 | 2026-11-27 | feature | open | The argument is complete: the empirical test design, the conclusion, the abstract and front matter, and the elenchus as a conversation | — |
+| DEAS-T4 | 2026-11-27 | feature | open | Every claim is verified to the level it is cited at, the research notes travel with the manuscript, and the whole manuscript has been reviewed | — |
+| DEAS-T5 | 2026-11-27 | feature | open | The manuscript is submitted to a chosen program in its required format | — |
 | DEAS-T6 | 2026-11-27 | feature | open | Chapter 7, The Design of an Empirical Test, drafted from its outline (7.1 to 7.6) | — |
 | DEAS-T7 | 2026-11-27 | feature | open | Chapter 8, Conclusion, drafted from its outline (8.1 to 8.4) | — |
 | DEAS-T8 | 2026-11-27 | feature | open | Abstract, authorship statement and abbreviations describe the finished manuscript; README word counts current | — |
-| DEAS-T9 | 2026-11-27 | feature | open | The research notes the ledger relies on are in references/research-notes, not linked into Gadfly by paths that no longer resolve | — |
-| DEAS-T10 | 2026-11-27 | feature | open | Every open item in Appendix A sections A.6 to A.9 is closed with a verified source or stated as a limitation | — |
+| DEAS-T9 | 2026-11-27 | feature | open | The research notes behind every citation are kept and published with the manuscript | — |
+| DEAS-T10 | 2026-11-27 | feature | open | Every open verification item is closed: each source is verified or the claim that needed it is withdrawn | — |
 | DEAS-T11 | 2026-11-27 | feature | open | One review pass over the complete manuscript for logic, citations, cross-references and prose, recorded as its own ledger section | — |
 | DEAS-T12 | 2026-11-27 | feature | open | The owner chooses the degree program or venue and its formatting and submission requirements | — |
 | DEAS-T13 | 2026-11-27 | feature | open | Manuscript formatted to the chosen requirements, exported, published to exports/ and Pages, and submitted | — |
@@ -61,3 +61,6 @@ _Nothing recorded yet._
 | DEAS-T38 | 2026-11-30 | docs | closed | The manuscript exports through Dissertation.Tools and publishes to GitHub Pages | built: 9d583ad, d55ce65 |
 | DEAS-T39 | 2026-11-30 | docs | closed | scripts\export.ps1 exports PDF, Word and Markdown through MindAttic.Export, configured by export.json | built: 9d583ad, d55ce65, scripts/export.ps1 |
 | DEAS-T40 | 2026-11-30 | docs | closed | The full text is published as one page on GitHub Pages | built: .github/workflows/docs.yml, docs/elenchus-at-scale.md |
+| DEAS-T41 | 2026-11-30 | docs | closed | Export the current manuscript (V1, 49,719 words) to exports/ as PDF, Word and Markdown so the owner can read it; owner request 2026-11-30 (MAT-T462) | c60598a |
+| DEAS-T42 | 2026-11-30 | docs | open | Revise the formal model and method so the examiner holds a Socratic conversation: turn = acknowledgement + challenge, threads on one claim, stated premises for constructed contradictions, student-initiated questions, reflection allowed, warm tone, spoken bridges | — |
+| DEAS-T43 | 2026-11-30 | docs | open | Chapters 03 and 04 rewritten for threads, acknowledgement, stated premises (Prop. 3.2), student questions (reverses correction 43), reflection vs Nisbett-Wilson, tone, spoken Close; short additions to 02 and 06; ledger corrections; rebuild the compiled manuscript | — |

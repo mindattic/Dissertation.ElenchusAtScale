@@ -33,8 +33,8 @@ Each line is also a `tickets milestone check` (build | exists | harness | signof
 ## 4. Epics, in priority order
 | Priority | Epic (ticket) | What it delivers | Features |
 |---|---|---|---|
-| 900 | DEAS-T3 Finish the chapters | Chapters 7 and 8 drafted, abstract and front matter final | DEAS-T6 Empirical test chapter (990), DEAS-T7 Conclusion (980), DEAS-T8 Abstract and front matter (970) |
-| 800 | DEAS-T4 Verification and review | Ledger open items closed or stated; research notes in the repo; one full review pass | DEAS-T9 Research notes in repo (890), DEAS-T10 Open verification items (880), DEAS-T11 Whole-manuscript review (870) |
+| 900 | DEAS-T3 The argument complete | Chapters 7 and 8 drafted, abstract and front matter final | DEAS-T6 Empirical test chapter (990), DEAS-T7 Conclusion (980), DEAS-T8 Abstract and front matter (970) |
+| 800 | DEAS-T4 Every claim verified | Ledger open items closed or stated; research notes in the repo; one full review pass | DEAS-T9 Research notes in repo (890), DEAS-T10 Open verification items (880), DEAS-T11 Whole-manuscript review (870) |
 | 700 | DEAS-T5 Submission | Venue chosen, manuscript formatted, exported and submitted | DEAS-T12 Submission target (790), DEAS-T13 Formatted submission (780) |
 
 ## 5. Out of scope (not before this milestone)

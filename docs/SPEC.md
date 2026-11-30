@@ -10,6 +10,8 @@ status: living
 > in the tree. `docs/RELEASE.md` says which part of this the current milestone delivers.
 
 ## 1. Product definition
+**Place in the ecosystem:** a writing product (`docs/ECOSYSTEM.md` §2.2), built on the scholarly-writing platform (Dissertation.Tools).
+
 *Elenchus at Scale: Socratic Oral Assessment by Synthetic Examiners* is a dissertation manuscript. Using Gadfly as
 its case, it argues that whether a synthetic Socratic examiner's evidence is fit to inform a grade depends on five
 conditions (wide sampling across the instructor's objectives, anchored rubrics, fairness controls, blind human grading
@@ -73,7 +75,7 @@ The argument is drafted, sourced and published.
 - **S1.3.2 Pages site** — DEAS-T40 — built. The full text is one page on
   https://mindattic.github.io/Dissertation.ElenchusAtScale/. Evidence: `.github/workflows/docs.yml`.
 
-### E2. Finish the chapters — DEAS-T3 — MS-44 (priority 900)
+### E2. The argument complete — DEAS-T3 — MS-44 (priority 900)
 #### F2.1 Empirical test chapter — DEAS-T6 — MS-44 (990)
 - **S2.1.1 Draft Chapter 7 design** — DEAS-T14. As an examiner, I want sections 7.1 to 7.3 (questions, design,
   measures) in full prose, so that the test is specified. Acceptance: given the outline, when drafted, then every
@@ -88,11 +90,11 @@ The argument is drafted, sourced and published.
   abstract, authorship statement and abbreviations describe the finished manuscript, the draft marker is gone and the
   README word counts are current.
 
-### E3. Verification and review — DEAS-T4 — MS-44 (polish, priority 800)
-#### F3.1 Research notes in repo — DEAS-T9 — MS-44 (890)
+### E3. Every claim verified — DEAS-T4 — MS-44 (polish, priority 800)
+#### F3.1 Research notes published — DEAS-T9 — MS-44 (890)
 - **S3.1.1 Bring research notes over** — DEAS-T18. Given the ledger cites Gadfly `docs/research` notes, when they are
   copied into `references/research-notes`, then every README and VERIFICATION.md link resolves inside this repo.
-#### F3.2 Open verification items — DEAS-T10 — MS-44 (880)
+#### F3.2 Every source verified — DEAS-T10 — MS-44 (880)
 - **S3.2.1 Measurement theory sources** — DEAS-T19. Item response theory, adaptive testing, sequential analysis and
   generalizability theory sources located and related to Chapter 3, or the gap stated as a limitation (A.7).
 - **S3.2.2 Close remaining ledger items** — DEAS-T20. Every A.6 to A.9 open item closed with a verified source or
@@ -101,7 +103,7 @@ The argument is drafted, sourced and published.
 - **S3.3.1 Review pass** — DEAS-T21. One pass over logic, unsupported claims, citation form, orphan references,
   cross-references and prose, fixes applied and recorded as its own Appendix A section.
 
-### E4. Submission — DEAS-T5 — MS-44 (release, priority 700)
+### E4. Manuscript submitted — DEAS-T5 — MS-44 (release, priority 700)
 #### F4.1 Submission target — DEAS-T12 — MS-44 (790)
 - **S4.1.1 Choose program and rules** — DEAS-T22 (owner decision). The owner names the degree program or venue,
   committee and formatting and submission requirements; they are recorded in AGENTS.md and RELEASE.md.
@@ -118,7 +120,7 @@ The argument is drafted, sourced and published.
 - No license file: all rights reserved, unless the owner chooses one at submission.
 
 ## 6. Interfaces and dependencies
-- **Dissertation.Tools** (`..\Dissertation.Tools`): export, publish, word count, ledger conventions.
+- **Platform by concern** (`docs/ECOSYSTEM.md` §2.1): scholarly writing, Dissertation.Tools (Format and export DEAS-T23 requires its publish pipeline DT-T2); documents, MindAttic.Export; the plan, MindAttic.Tickets.: export, publish, word count, ledger conventions.
 - **MindAttic.Export**: renders PDF, Word and Markdown.
 - **Gadfly**: the case; cited at pinned commits only, never changed from here.
 - **Dissertation.SyntheticExchangeTheory**: the sibling manuscript whose conventions this one follows.
@@ -131,3 +133,4 @@ The argument is drafted, sourced and published.
 | Date | Change to scope | Ticket |
 |---|---|---|
 | 2026-11-30 | Specification written from README, BIBLE, RELEASE, chapters and the ticket history; built history filed as DEAS-T26..T40 | MAT-T377 |
+| 2026-11-30 | MAT-T462 source-to-sea pass: 5 renamed, 0 buckets dissolved, 2 requires added (DEAS-T23 requires DT-T2; DEAS-T21 requires DEAS-T43), 1 platform re-point (exports through Dissertation.Tools) | MAT-T475 |
