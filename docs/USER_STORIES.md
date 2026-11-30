@@ -45,3 +45,19 @@ _Nothing recorded yet._
 | DEAS-T22 | 2026-11-27 | chore | open | Ask the owner for the degree program or venue, committee and formatting and submission requirements, and record them in AGENTS.md and docs/RELEASE.md | — |
 | DEAS-T23 | 2026-11-27 | docs | open | Apply the chosen formatting requirements (title page, front matter, citation and layout rules in export.json and the chapters), run scripts\export.ps1 -Publish, and check the PDF and Word copies | — |
 | DEAS-T24 | 2026-11-27 | chore | open | Submit the final export through the chosen program or venue and record where and when in README and the ledger (owner sign-off) | — |
+| DEAS-T25 | 2026-11-27 | feature | wont-do | MS-44 check #1 (exists) fails: Final export published | portfolio reset: covered by the milestone's own tasks; the check passes when they are done (steward does not re-propose a declined check ticket) |
+| DEAS-T26 | 2026-11-30 | docs | closed | The argument of the dissertation is drafted: front matter, Chapters 1 to 6, references and the verification ledger, exported and published | built: 3244fc1 extracted from Gadfly, chapters/ |
+| DEAS-T27 | 2026-11-30 | docs | closed | Chapters 1 to 6 drafted in full prose with APA citations at their ledger levels | built: 3244fc1 extracted from Gadfly, chapters/ |
+| DEAS-T28 | 2026-11-30 | docs | closed | Chapter 1 states the problem, the five conditions and the research questions (1.4) | built: chapters/01-introduction.md |
+| DEAS-T29 | 2026-11-30 | docs | closed | Chapter 2 reviews the six literatures against the verification ledger | built: chapters/02-literature.md |
+| DEAS-T30 | 2026-11-30 | docs | closed | Chapter 3 gives a formal model of evidence-gathering by questioning | built: chapters/03-formal-model.md |
+| DEAS-T31 | 2026-11-30 | docs | closed | Chapter 4 describes the Gadfly method as of commits e691015 and 5643444 | built: chapters/04-gadfly-method.md |
+| DEAS-T32 | 2026-11-30 | docs | closed | Chapter 5 examines validity, fairness and integrity against the five conditions | built: chapters/05-validity-fairness-integrity.md |
+| DEAS-T33 | 2026-11-30 | docs | closed | Chapter 6 states limitations and answers objections | built: chapters/06-limitations.md |
+| DEAS-T34 | 2026-11-30 | docs | closed | Every citation has a reference entry and a recorded verification level | built: 3244fc1 extracted from Gadfly, chapters/ |
+| DEAS-T35 | 2026-11-30 | docs | closed | The reference list holds the 83 cited works in APA 7 | built: chapters/80-references.md |
+| DEAS-T36 | 2026-11-30 | docs | closed | Appendix A records each source verification level and every correction | built: chapters/90-appendix-verification-ledger.md, references/VERIFICATION.md |
+| DEAS-T37 | 2026-11-30 | docs | closed | Front matter with a draft abstract, authorship statement and abbreviations | built: chapters/00-front-matter.md |
+| DEAS-T38 | 2026-11-30 | docs | closed | The manuscript exports through Dissertation.Tools and publishes to GitHub Pages | built: 9d583ad, d55ce65 |
+| DEAS-T39 | 2026-11-30 | docs | closed | scripts\export.ps1 exports PDF, Word and Markdown through MindAttic.Export, configured by export.json | built: 9d583ad, d55ce65, scripts/export.ps1 |
+| DEAS-T40 | 2026-11-30 | docs | closed | The full text is published as one page on GitHub Pages | built: .github/workflows/docs.yml, docs/elenchus-at-scale.md |

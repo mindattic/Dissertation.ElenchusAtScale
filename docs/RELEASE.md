@@ -61,3 +61,4 @@ automatically.
 ## 7. Decision record
 - 2026-11-27 — charter drafted from README/AGENTS.md/chapters/ledger/git log/tickets; Legion vote: **Approve**, 8 of 9 voters (plurality quorum reached, consensus 0.89); dissent: one voter read the "NEW tasks" line under the wont-do heading as wont-do; they are kept, so no change.
 - Triage: 1 open → done 0, duplicate 0, wont-do 1 (DEAS-T2 bughunt), kept 0; new 22 (3 epics DEAS-T3..T5, 8 features DEAS-T6..T13, 11 tasks DEAS-T14..T24), all approved; MS-44 active with two exists checks and a signoff.
+- 2026-11-30 — MAT-T360 consolidation (MAT-T377): 22 open → done 0, superseded 0, wont-do 0, kept 22; spec: built 11, active 11, next milestones 0 stories. The full product, with permanent exclusions in its Never list, is `docs/SPEC.md`; MS-44 is also the last milestone.
