@@ -138,5 +138,5 @@ Open tickets filed after the last spec pass, listed under their parent until the
 | Date | Change to scope | Ticket |
 |---|---|---|
 | 2026-11-30 | Specification written from README, BIBLE, RELEASE, chapters and the ticket history; built history filed as DEAS-T26..T40 | MAT-T377 |
-| 2026-11-30 | MAT-T462 source-to-sea pass: 5 renamed, 0 buckets dissolved, 2 requires added (DEAS-T23 requires DT-T2; DEAS-T21 requires DEAS-T43), 1 platform re-point (exports through Dissertation.Tools) | MAT-T475 |
+| 2026-11-30 | MAT-T462 single-source pass: 5 renamed, 0 buckets dissolved, 2 requires added (DEAS-T23 requires DT-T2; DEAS-T21 requires DEAS-T43), 1 platform re-point (exports through Dissertation.Tools) | MAT-T475 |
 | 2026-11-30 | MAT-T478 spec drift repaired: 1 open tickets filed after the spec listed in section 4 | MAT-T478 |
