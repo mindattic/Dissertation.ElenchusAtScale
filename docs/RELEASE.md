@@ -26,7 +26,7 @@ model capability.
 
 ## 3. Done when (acceptance checks)
 Each line is also a `tickets milestone check` (build | exists | harness | signoff).
-1. exists — `exports/Elenchus at Scale.pdf` holds the final export (via `scripts\export.ps1 -Publish`).
+1. exists — `exports/Socratic Oral Assessment by Synthetic Examiners.pdf` holds the final export (via `scripts\export.ps1 -Publish`).
 2. exists — `chapters/08-conclusion.md` is drafted (no "Status: outline" marker left in any chapter).
 3. signoff — the owner confirms the manuscript was submitted, naming where and when.
 

@@ -8,11 +8,17 @@ Capable language models have broken the assumption on which the written examinat
 
 # Statement on Authorship and Method
 
-This dissertation is being written in collaboration between its author and a large language model, and its research notes were prepared by language-model agents working under the project's verification rule. The thesis, the decision to pursue it, and the final judgment on every claim belong to the author. Section 1.7 describes the method in detail.
+This dissertation, *Socratic Oral Assessment by Synthetic Examiners* (subtitled *Elenchus at Scale: A Design Framework and Test Plan for Fair, Scalable Oral Examination*), is being written in collaboration between its author and a large language model, and its research notes were prepared by language-model agents working under the project's verification rule. The thesis, the decision to pursue it, and the final judgment on every claim belong to the author. Section 1.7 describes the method in detail.
 
 The verification rule is that no source is cited as checked unless it was. Every work in the reference list was located in a research pass on 21 November 2026 and is recorded in Appendix A at the level at which it was read: full text read, abstract or publisher page read, or record located. Claims attributed to works read only at the abstract level are confined to what the abstract establishes. Primary works that were located but not opened are cited only through a secondary source that was read, in the form "as cited in", and Appendix A lists them. Quotations appear only where the exact text was seen. The verification pass also found 28 claims, in popular retellings of the literature or in the project's own documentation, that were wrong or overstated; Appendix A, Section A.4, lists them.
 
-# Abbreviations
+# Abbreviations and Terms
+
+| Term | Meaning |
+|---|---|
+| Anchoring | Scoring tied to the objective and its fixed rubric, not to the path the conversation took; the condition under which adaptive questioning and comparable scores are compatible (Sections 1.3 and 1.5) |
+| Fitness Conditions | The five conditions under which a synthetic examiner's evidence is fit to inform a grade: wide sampling of objectives; anchoring; controls for anxiety, accent, disfluency and transcription error; blind reconcile; and integrity signals kept as context, never as verdicts (Section 1.3) |
+| Blind reconcile | Human grading done blind to the machine's judgment, combined by a weight fixed in advance, with large disagreements reconciled on the evidence by a reviewer independent of both judgments rather than settled by override (requirement M13, Section 3.8) |
 
 | Abbreviation | Meaning |
 |---|---|
