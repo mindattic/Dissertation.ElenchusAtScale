@@ -1,9 +1,0 @@
-Socratic method
-elenchus
-oral assessment
-large language models
-LLM-as-a-judge
-automated scoring
-dynamic assessment
-academic integrity
-speech recognition fairness
