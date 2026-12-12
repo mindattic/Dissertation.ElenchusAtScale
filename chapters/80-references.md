@@ -1,6 +1,6 @@
 # References
 
-*Format: APA 7th edition. The verification level of each work (full text read, abstract or publisher page read, or record located) is recorded in Appendix A. Preprints and gray literature are identified as such. Primary works known only through a secondary source are cited in the text in the form "as cited in" and are not listed here; Appendix A, Section A.3, lists them.*
+*Format: APA 7th edition. The verification level of each work (full text read, abstract or publisher page read, or record located) is recorded in Appendix B. Preprints and gray literature are identified as such. Primary works known only through a secondary source are cited in the text in the form "as cited in" and are not listed here; Appendix B, Section B.3, lists them.*
 
 Adesope, O. O., Trevisan, D. A., & Sundararajan, N. (2017). Rethinking the use of tests: A meta-analysis of practice testing. *Review of Educational Research, 87*(3), 659–701. https://doi.org/10.3102/0034654316689306
 

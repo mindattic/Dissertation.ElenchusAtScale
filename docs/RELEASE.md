@@ -19,7 +19,7 @@ model capability.
 - **Published means:** the finished manuscript, formatted to the chosen program's or venue's requirements, is
   submitted, and its final PDF, Word and Markdown are in `exports/` and on the Pages site.
 - **The natural stopping point:** Chapters 7 (empirical test design) and 8 (conclusion) are drafted in full, the
-  abstract and front matter describe the finished work, the open verification items in Appendix A are closed or
+  abstract and front matter describe the finished work, the open verification items in Appendix B are closed or
   stated as limitations, one whole-manuscript review pass is recorded in the ledger, and the manuscript is
   submitted. The thesis already states that it designs a test and reports no result, so a submitted, verified
   manuscript is complete without running the study.
@@ -48,14 +48,14 @@ automatically.
 - Fitting the Chapter 3 model to data.
 
 ## 6. Current verified state
-- Front matter, Chapters 1 to 6, the reference list (83 works) and Appendix A are drafted: 41,894 body words
+- Front matter, Chapters 1 to 6, the reference list (83 works) and Appendix B are drafted: 41,894 body words
   (counted 22 November 2026, README).
 - Chapters 7 and 8 are outlines only (`chapters/07-empirical-test-design.md`, `chapters/08-conclusion.md`).
 - Export and Pages run through Dissertation.Tools (`scripts/export.ps1`, `.github/workflows/docs.yml`); the repo
   was extracted from Gadfly (3244fc1) and renamed (9d583ad).
 - `references/research-notes/README.md` still links to Gadfly's `docs/research/` with paths that no longer resolve
   in this repo.
-- Open items are listed at the end of ledger sections A.6 to A.9 (measurement-theory sources, paywalled figures,
+- Open items are listed at the end of ledger sections B.6 to B.9 (measurement-theory sources, paywalled figures,
   AI Act provisions, gaze aversion, a reference transcript).
 
 ## 7. Decision record

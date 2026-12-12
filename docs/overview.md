@@ -5,7 +5,7 @@
 **Also known as:** *Socratic Oral Assessment by Synthetic Examiners*, this subtitle's short-lived run as the main title (1-11 December 2026, DEAS-T44, reverted DEAS-T50). The title is `Elenchus at Scale` throughout, matching the repo `Dissertation.ElenchusAtScale`; so are its exports, `exports/Elenchus at Scale.*` and the Pages article `docs/elenchus-at-scale.md`.
 
 **Author:** MindAttic.
-**Status:** Working draft (in progress). 41,894 words of body text across eight chapters (46,989 with the front matter and Appendix A; the reference list, about 2,400 more, is not counted). Chapters 7 and 8 are still early drafts. Citations are APA 7, with verification levels recorded in Appendix A. (Word counts: whitespace-separated words in the committed `chapters/*.md`, with LaTeX math, code blocks, comments and link targets removed; body is chapters 01 to 08, the total adds the front matter and Appendix A, and neither includes `80-references.md`. Counted 22 November 2026.)
+**Status:** Working draft (in progress). 41,894 words of body text across eight chapters (46,989 with the front matter and Appendix B; the reference list, about 2,400 more, is not counted). Chapters 7 and 8 are still early drafts. Citations are APA 7, with verification levels recorded in Appendix B. (Word counts: whitespace-separated words in the committed `chapters/*.md`, with LaTeX math, code blocks, comments and link targets removed; body is chapters 01 to 08, the total adds the front matter and Appendix B, and neither includes `80-references.md`. Counted 22 November 2026.)
 
 ## Thesis in one paragraph
 
@@ -28,7 +28,7 @@ A Socratic oral examination conducted by synthetic examiners — language models
 | `07-empirical-test-design.md` | Chapter 7: The Design of an Empirical Test |
 | `08-conclusion.md` | Chapter 8: Conclusion |
 | `80-references.md` | References |
-| `90-appendix-verification-ledger.md` | Appendix A: Source Verification Ledger |
+| `90-appendix-verification-ledger.md` | Appendix B: Source Verification Ledger |
 
 ## History
 
@@ -48,7 +48,7 @@ Never hand-edit an export: edit the chapters under [`chapters/`](../chapters/), 
 
 ## Verification
 
-Citations are APA 7, inline. No source is cited as verified unless it was read at the level recorded in Appendix A ([`chapters/90-appendix-verification-ledger.md`](../chapters/90-appendix-verification-ledger.md)); `references/VERIFICATION.md` and `references/UNRETRIEVED.md` track status and gaps, and `references/research-notes/` holds the per-source notes.
+Citations are APA 7, inline. No source is cited as verified unless it was read at the level recorded in Appendix B ([`chapters/90-appendix-verification-ledger.md`](../chapters/90-appendix-verification-ledger.md)); `references/VERIFICATION.md` and `references/UNRETRIEVED.md` track status and gaps, and `references/research-notes/` holds the per-source notes.
 
 ## License
 

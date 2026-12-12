@@ -26,7 +26,7 @@ published on GitHub Pages and submitted.
 - Front matter: abstract, authorship statement, abbreviations.
 - Chapters 1 to 8: introduction, literature, formal model, the Gadfly method, validity/fairness/integrity,
   limitations, the design of an empirical test, conclusion.
-- References (APA 7) and Appendix A, the source verification ledger, with the research notes it relies on.
+- References (APA 7) and Appendix B, the source verification ledger, with the research notes it relies on.
 - Export and publishing through Dissertation.Tools; submission to the program or venue the owner chooses.
 
 ### 2.2 Never in the product
@@ -39,7 +39,7 @@ published on GitHub Pages and submitted.
 
 ## 3. Users and roles
 - **The author (owner):** chooses the program or venue, signs off the submission.
-- **Examiners and reviewers:** read the manuscript and check its sources through Appendix A.
+- **Examiners and reviewers:** read the manuscript and check its sources through Appendix B.
 - **Agents:** draft, verify and export under the BIBLE's laws (citations at their recorded levels, never hand-edit an
   export, every pass recorded in the ledger).
 
@@ -61,7 +61,7 @@ The argument is drafted, sourced and published.
 - **S1.1.6 Chapter 6 Limitations** — DEAS-T33 — built. Evidence: `chapters/06-limitations.md`.
 
   Acceptance for each: given the chapter, when it is read, then it is full prose with no "Status: outline" marker and
-  every citation appears in the reference list and Appendix A at its level.
+  every citation appears in the reference list and Appendix B at its level.
 
 #### F1.2 Sources and ledger — DEAS-T34 — built
 - **S1.2.1 Reference list** — DEAS-T35 — built. 83 works, APA 7. Evidence: `chapters/80-references.md`.
@@ -81,7 +81,7 @@ The argument is drafted, sourced and published.
   measures) in full prose, so that the test is specified. Acceptance: given the outline, when drafted, then every
   source is a ledger source cited at its level.
 - **S2.1.2 Draft Chapter 7 decisions** — DEAS-T15. Sections 7.4 to 7.6 (thresholds and decision rules, ethics,
-  threats to validity) in full prose; any new source recorded in Appendix A.
+  threats to validity) in full prose; any new source recorded in Appendix B.
 #### F2.2 Conclusion — DEAS-T7 — MS-44 (980)
 - **S2.2.1 Draft Chapter 8** — DEAS-T16. As an examiner, I want each research question of 1.4 answered, what a
   synthetic examiner can and cannot do stated, and future work named, so that the argument closes.
@@ -96,12 +96,12 @@ The argument is drafted, sourced and published.
   copied into `references/research-notes`, then every README and VERIFICATION.md link resolves inside this repo.
 #### F3.2 Every source verified — DEAS-T10 — MS-44 (880)
 - **S3.2.1 Measurement theory sources** — DEAS-T19. Item response theory, adaptive testing, sequential analysis and
-  generalizability theory sources located and related to Chapter 3, or the gap stated as a limitation (A.7).
-- **S3.2.2 Close remaining ledger items** — DEAS-T20. Every A.6 to A.9 open item closed with a verified source or
+  generalizability theory sources located and related to Chapter 3, or the gap stated as a limitation (B.7).
+- **S3.2.2 Close remaining ledger items** — DEAS-T20. Every B.6 to B.9 open item closed with a verified source or
   stated as a limitation.
 #### F3.3 Whole-manuscript review — DEAS-T11 — MS-44 (870)
 - **S3.3.1 Review pass** — DEAS-T21. One pass over logic, unsupported claims, citation form, orphan references,
-  cross-references and prose, fixes applied and recorded as its own Appendix A section.
+  cross-references and prose, fixes applied and recorded as its own Appendix B section.
 
 ### E4. Manuscript submitted — DEAS-T5 — MS-44 (release, priority 700)
 #### F4.1 Submission target — DEAS-T12 — MS-44 (790)

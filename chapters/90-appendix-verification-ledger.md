@@ -1,22 +1,22 @@
-# Appendix A: Source Verification Ledger
+# Appendix B: Source Verification Ledger
 
 This manuscript follows a strict rule: no source is cited as if it had been checked unless it was. This appendix records the level at which each work in the reference list was verified, so that a reader or examiner can see how much weight each citation bears. Every work was located in the research pass of 21 November 2026 (Gadfly ticket GAD-T254). The research notes, with the full reference, the page opened, the verified quotation or paraphrase, and a confidence rating for each source, are kept with the project in `docs/research/`, and their consolidated ledger is `docs/research/references/VERIFICATION.md`.
 
 **Levels.**
 
-- **Full text read.** The work itself (or, where noted in brackets, the relevant chapters or sections) was opened and the cited content was checked against it. Books whose cited passages were located by searching the work's own text, with the rest unread, would be listed separately in A.1; there are none at present.
+- **Full text read.** The work itself (or, where noted in brackets, the relevant chapters or sections) was opened and the cited content was checked against it. Books whose cited passages were located by searching the work's own text, with the rest unread, would be listed separately in B.1; there are none at present.
 - **Abstract or publisher page read.** The abstract, publisher landing page or index record was read; the body was not. Claims attributed to these works are confined to what such pages establish.
 - **Record located.** The bibliographic record was confirmed but the content was not read. Such works are cited only for central, widely documented claims and are flagged for a library check.
 
-## A.1 Full text read (in whole or in the relevant parts)
+## B.1 Full text read (in whole or in the relevant parts)
 
 Bisra et al. (2018) [abstract, introduction, moderator table, discussion]; Bloom et al. (1956) [OCR of the 1956 edition: introduction to the six classes, Comprehension on extrapolation, Application on writing test items]; Bransford & Schwartz (1999) [framing sections, pp. 8–9 of the laboratory copy, and the closing section]; Casabianca et al. (2023) [Introduction and Discussion]; Chi et al. (1994) [abstract, pp. 452–454]; Coghlan et al. (2021) [open-access copy, the argument sections]; Damphousse et al. (2007) [abstract and executive summary, pp. i–iii]; De Beer (2006); Dunlosky et al. (2013) [abstract, Sections 1, 2.5 and 8.5]; Ericsson & Simon (1998) [pp. 178–184]; European Commission (2025) [Section 7 on Article 5(1)(f), paras. 247–263, and para. 5 on status]; Feuerstein et al. (n.d.) [opening section, the structure of the instruments, the passages on mediation and graduated prompting]; Fuchs et al. (2011) [author manuscript: introduction, measure, discussion]; Joughin (2010) [pp. 7, 10–12, 14–16]; Karpicke & Blunt (2011) [abstract, Experiment 1, Fig. 1]; Krathwohl (2002); Meadows & Billington (2005) [title page, pp. 18 and 41]; Milani et al. (2025) [repository copy: abstract, Sections 3 and 4.1]; National Research Council (2003) [Chapter 6, the subsection on voice stress analysis]; Pan & Rickard (2018) [abstract, coding, the three-factor framework]; Papoutsaki et al. (2016) [author copy: abstract, evaluation]; Piaget (1929) [Introduction, Sections 1–2, pp. 2–14]; Plato (1966) [Stephanus 21b–23a and 30e–31a, Perseus]; Plato (1967) [82b, 82e and 84a–85d, Perseus]; Rayner (2009) [benchmark data, pp. 2–3]; Regulation (EU) 2024/1689 [EUR-Lex: Recitals 18, 44 and 56; Arts. 3(34), 3(39), 5(1)(f), 6(3), 14 and 113; Annex III, point 3]; Roediger & Karpicke (2006) [abstract, Experiment 1, Experiment 2 design]; Rowland (2014) [abstract, method, overall effect, moderator table]; Sarabi Asl et al. (2024) [introduction and models section, pp. 2–5]; Shermis (2014) [abstract, data, agreement results, limitations]; Stad et al. (2019) [abstract, introduction, procedure, scoring]; van der Vleuten et al. (2010) [the sections on specificity, objectivity and sampling]; van Gog & Sweller (2015) [abstract and introduction]; Verga et al. (2024) [arXiv version 2: Sections 2.2, 3.1, 4.1–4.4, Tables 1–2]; Vygotsky (1978) [Chapter 6, pp. 85–87, community scan]; Wang et al. (2024) [arXiv version: Sections 1–3]; Wolfsdorf (2013) [introduction, the sections on Vlastos and Benson, conclusion; proof copy]; Yoder-Himes et al. (2022) [abstract, methods, results, limitations]; Zheng et al. (2023) [arXiv version 4: Sections 3.3, 3.4, 4.2].
 
-## A.2 Abstract or publisher page read
+## B.2 Abstract or publisher page read
 
 Adesope et al. (2017); Akimov & Malin (2020); Alessio et al. (2017); Barnett & Ceci (2002); Benson (1995) [with Wolfsdorf's (2013) summary of the argument]; Benson (2000); Bond & DePaulo (2006); Buolamwini & Gebru (2018); Caffrey et al. (2008); Chi et al. (1989) [abstract on p. 145, from the page image]; Chiang & Lee (2023); Chiang et al. (2024); Dendir & Maxwell (2020); DePaulo et al. (2003); Ericsson & Simon (1980); Fox et al. (2011); Giddens et al. (2013); Ginsburg (1997); Harnsberger et al. (2009); Haywood & Lidz (2007) [description and Chapter 1 preview]; Hembree (1988); Henkel et al. (2023) [preprint]; Henkel et al. (2024); Horwitz et al. (1986); Huxham et al. (2012); Karpicke & Aue (2015); Koenecke et al. (2020); Kortemeyer (2023) [APS abstract and arXiv abstract; the quoted sentence is from the arXiv abstract]; Lantolf & Poehner (2004); Liang et al. (2023) [abstract, with the PMC summary and results passage]; Memon et al. (2010); Mizumoto & Eguchi (2023); Mujtaba et al. (2024); Nisbett & Wilson (1977); Pack et al. (2024); Panickssery et al. (2024) [preprint; abstract and Fig. 1]; Seeskin (1987); Semmelmann & Weigelt (2018); Sotiriadou et al. (2020); von der Embse et al. (2018); Wass et al. (2003); Weber-Wulff et al. (2023); Woldeab & Brothen (2019).
 
-## A.3 Record located
+## B.3 Record located
 
 **Cited directly at this level.** Biggs & Collis (1982). The book was not opened. Section 2.7 uses only the commonly described distinction between answers of one point, several unconnected points, integrated points and generalized points, and attributes no wording to the book.
 
@@ -28,7 +28,7 @@ Adesope et al. (2017); Akimov & Malin (2020); Alessio et al. (2017); Barnett & C
 - Grigorenko, E. L., & Sternberg, R. J. (1998). Dynamic testing. *Psychological Bulletin, 124*(1), 75–111. Named inside a quotation from De Beer (2006).
 - Joughin, G. (1998). Dimensions of oral assessment. *Assessment & Evaluation in Higher Education, 23*(4), 367–378. The six dimensions are cited from Joughin's own 2010 restatement.
 
-## A.4 Corrections made to the working draft
+## B.4 Corrections made to the working draft
 
 Numbered, cumulative and never renumbered. Items 1 to 28 were found by the research pass (GAD-T254) in popular retellings of the literature or in the project's own documentation, and the dissertation was drafted to avoid them; items from 29 were found while drafting.
 
@@ -65,7 +65,7 @@ Numbered, cumulative and never renumbered. Items 1 to 28 were found by the resea
 31. **Objectives do not open with the same question.** The outline of Chapter 4 and the project's evidence-to-design review (`docs/EVIDENCE_MAP.md`) described "a fixed opening question per objective." The build fixes the opening move (Elicit) and the rubric, but each opening question is newly worded by the panel. Section 4.3.2 describes the build; the stronger condition of Section 2.4.3 is not met.
 32. **Close is not a move the examiner chooses.** Section 1.2 listed Close among the moves the examiner chooses. The planner never issues it: an objective ends when the evidence rules settle it or a limit closes it. Section 1.2 now says so (Sections 4.3.3, 4.5).
 33. **"Integrity signals ... never enter the grade" needed qualifying.** Section 1.2 said so without qualification. No signal enters the score arithmetic, but in the build delivery cues, including voice strain, steer how hard the next question presses (owner decision (b)); the gaze fade and spoken remark act on the student during answers (owner decision (c)); and an answer flagged by the recitation check is left out of the evidence. Section 1.2 now says so, and Sections 4.3.5 and 4.8 examine each.
-34. **"Looking away is a well-supported sign of thinking" is not supported by the verified ledger.** The project's reviewer-facing explanations (`Gadfly.Server/Review/IntegrityExplanations.cs`) describe looking up or away while answering as "a well-supported sign of thinking." No source in the research pass addresses gaze aversion during thinking; the verified evidence that explaining aloud slows people down (Fox et al., 2011) is about time, not gaze. The dissertation does not repeat the claim (Section 4.8.2), and the literature on it is added to the open items (A.7).
+34. **"Looking away is a well-supported sign of thinking" is not supported by the verified ledger.** The project's reviewer-facing explanations (`Gadfly.Server/Review/IntegrityExplanations.cs`) describe looking up or away while answering as "a well-supported sign of thinking." No source in the research pass addresses gaze aversion during thinking; the verified evidence that explaining aloud slows people down (Fox et al., 2011) is about time, not gaze. The dissertation does not repeat the claim (Section 4.8.2), and the literature on it is added to the open items (B.7).
 35. **The instructor's review of the concept map and rubrics is possible, not required.** Section 1.2 said "the instructor reviews and edits both." The build lets the instructor edit both and protects the edits, but no step was found that requires approval before an examination runs on them. Section 1.2 now says so (Section 4.2).
 36. **The Contradiction move does not accept a resolution in either direction.** The outline of Chapter 4 said the move "accepts a resolution in either direction." In the build the student's resolution is judged on the judge's four criteria, with accuracy against the source weighted most, and a resolution judged below 0.5 caps the objective's level at Basic Explanation as a failure to reconcile. A coherent resolution toward the claim the source contradicts is therefore counted both as an error of accuracy and as incoherence. Section 4.4 records the shortfall against requirement M7.
 37. **Gadfly records more integrity signals than Chapter 4 described, among them an estimate of machine-like text.** Section 4.8 described three kinds of signal (recitation, gaze and voice). The build also records browser events (tab hidden, focus lost, full screen left, an extra screen, pasting, copying the question), audio events from the recognizer (a second voice, whispering, a reading-aloud rhythm), a camera episode in which the face in view no longer resembles the face at the start, and a panel estimate of how likely an answer "was read aloud from AI-generated or written text rather than composed while speaking," compared with the student's other answers (`Gadfly.Sources/TextStyleAssessor.cs`); at 0.7 or more it becomes an integrity event that the human examiner sees while grading. None enters the score. The text-style estimate is a detector of machine-style text applied to transcribed speech, and it appears neither in Chapter 4 nor in the project's evidence-to-design review. Sections 5.2.2 and 5.6.1 describe it against the evidence on detectors (Liang et al., 2023; Weber-Wulff et al., 2023).
@@ -86,20 +86,20 @@ Items 44 to 50 are reserved for the corrections drafted under GAD-T330, which th
 56. **Repair was misread as answers.** Section 4.7 and item 43 concern the examiner's clarification of a transcript. The build also needed to recognise the student's own requests for repair, and its first gate, keyed to question marks and a short word list, missed most spoken forms, because the recognizer rarely writes a question mark. M4 now covers repair (Sections 3.2, 5.3.1), and its recognition across languages is hypothesis H5.
 57. **A failed panel had been published as a score.** Nothing in Chapters 4 or 5 described the build's handling of a panel outage. In the build a wholly failed panel had been stored as zero and published automatically, a single surviving member could publish, and a lapsed provider credential had reduced the panel from four members to two for more than a week. M17 now states the requirement, and Sections 5.9 and 6.6 the consequences.
 
-## A.5 Checks closed
+## B.5 Checks closed
 
 - **Citation details corrected by the research pass** and used in the reference list: Woldeab and Brothen (2019) is in the *International Journal of E-Learning & Distance Education*; Bond and DePaulo (2006) is in *Personality and Social Psychology Review*; Memon et al. is dated 2010; the Sotiriadou et al. (2020) DOI resolves to the title given in the reference list.
 - **AI Act Annex III, point 3,** was read on EUR-Lex, closing an earlier reading from an unofficial mirror.
 - **Item 28 acted on by the project.** GAD-T259 withdrew the privacy documentation's statement that "Nothing infers emotion" and replaced the reviewer's "strain" wording with raw acoustic differences; items 39 and 40 record what the new wording still overstates.
 - **Items 15 and 36 acted on by the project.** GAD-T268 counts transfer only from Apply, and GAD-T266 settles a contradiction by the coherence of its resolution, either revision being legitimate (Section 5.2).
 
-## A.6 First drafting pass (GAD-T256, 21 November 2026)
+## B.6 First drafting pass (GAD-T256, 21 November 2026)
 
 Drafted the abstract, Chapters 1 and 2 and the reference list, and outlined Chapters 3 to 8. Every work cited in Chapters 1 and 2 is listed above at its recorded level, and every quotation was taken from a passage recorded as seen in the research notes. Item 29 was found and corrected.
 
 **Open items.**
 
-- **Read the primary works now cited only through secondary sources** (A.3), and Biggs and Collis (1982), before quoting any of them directly.
+- **Read the primary works now cited only through secondary sources** (B.3), and Biggs and Collis (1982), before quoting any of them directly.
 - **Check figures blocked by paywalls:** the effect sizes in Adesope et al. (2017) and Caffrey et al. (2008); the nine dimensions in Barnett and Ceci (2002); the agreement statistics in Mizumoto and Eguchi (2023) and Pack et al. (2024); the marks and anxiety measures in Huxham et al. (2012).
 - **Read in full the works Chapter 2 relies on most heavily at the abstract level:** Wass et al. (2003), Koenecke et al. (2020), Huxham et al. (2012) and Fox et al. (2011).
 - **Plato translations:** the Perseus translations (Fowler, Lamb) were used; their copyright status for long quotation was not checked.
@@ -107,7 +107,7 @@ Drafted the abstract, Chapters 1 and 2 and the reference list, and outlined Chap
 - **Bibliographic details:** the end page of Wolfsdorf (2013) and the book's catalogue year (2012 or 2013); the date and publication details of Feuerstein et al. (n.d.); the volume number of Benson (1995), taken from search listings.
 - **Sources still to find for Chapter 3:** the measurement-theory literature (item response theory, adaptive testing, the design of experiments) on which the formal model will draw.
 
-## A.7 Second drafting pass (GAD-T274, 21 November 2026)
+## B.7 Second drafting pass (GAD-T274, 21 November 2026)
 
 Drafted Chapters 3 and 4 in full. Chapter 3 states the formal model from its own definitions and cites only works already cited in Chapter 2, at their recorded levels; it adds no new source. Chapter 4 describes Gadfly as committed on the repository's main line at commit `e691015`, naming the file in which each behaviour can be checked. Items 30 to 36 were found by comparing the earlier chapters, the outline of Chapter 4 and the project's documentation with that code. Section 1.2 was corrected for items 30, 32, 33 and 35.
 
@@ -118,9 +118,9 @@ Drafted Chapters 3 and 4 in full. Chapter 3 states the formal model from its own
 - **A pending bug-fix batch.** At the time of writing, uncommitted fixes in the project's working tree changed some details that Chapter 4 describes (among them how an answered Synthesize question can settle an objective, and how a contradiction put to the student but not yet judged is counted). When they land, Sections 4.4 and 4.5 should be checked against main again.
 - **Proposed changes.** Chapter 4 names sixteen proposed, unapproved changes (GAD-T258 to GAD-T273) from the project's evidence review. As any of them lands, the requirements table (Section 4.11) should be updated.
 
-Both of the last two items were closed in the third drafting pass (A.8): the bug-fix batch landed as `d78d879`, and fourteen of the sixteen changes landed; Section 5.2 records both, and Table 5.1 restates the requirements table.
+Both of the last two items were closed in the third drafting pass (B.8): the bug-fix batch landed as `d78d879`, and fourteen of the sixteen changes landed; Section 5.2 records both, and Table 5.1 restates the requirements table.
 
-## A.8 Third drafting pass (GAD-T282, 21 November 2026)
+## B.8 Third drafting pass (GAD-T282, 21 November 2026)
 
 Drafted Chapters 5 and 6 in full. Both cite only works already in the reference list, at their recorded levels; they add no new source. Chapter 5 describes Gadfly as committed on the repository's main line at commit `5643444`, which includes the bug-fix batch (`d78d879`) and the approved changes GAD-T259 and GAD-T261 to GAD-T273; GAD-T258 and GAD-T260 remain held. Chapter 4 is kept as a description of commit `e691015`, with a pointer in Section 4.1 to Section 5.2, which records what has changed since. Items 37 to 42 were found by comparing the earlier chapters and the project's documentation with that code.
 
@@ -130,10 +130,10 @@ Drafted Chapters 5 and 6 in full. Both cite only works already in the reference 
 - **Facial comparison.** The camera episode for a face that no longer resembles the one at the start compares face geometry within a session. The Act's provisions on biometric identification and verification were not read in this pass, and the disparity evidence (Yoder-Himes et al., 2022) concerns flagging for review, not identity comparison. Both should be checked.
 - **High-risk duties.** The obligations that follow from classification as high-risk (risk management, data governance, logging, technical documentation, accuracy, registration) rest on provisions of Regulation (EU) 2024/1689 that were not read. Section 5.8.4 names them only as the project's documentation names them. They should be read before Chapter 7's ethics section relies on them.
 - **Territorial scope.** Gadfly's EU default turns on an organization's and a student's marking as being in the EU or EEA (Section 5.8.2). Whether those markers track the Act's scope depends on provisions not read here.
-- **Calibration expiry.** A panel calibration is recorded against a panel name, and nothing found in the build reopens it when a provider changes the model behind a name (Section 6.6). Pack et al. (2024) is the only source on drift; its coefficients are behind a paywall (A.6).
-- **Gaze aversion during thinking** (A.7) is still open, now in two places (items 34 and 42).
+- **Calibration expiry.** A panel calibration is recorded against a panel name, and nothing found in the build reopens it when a provider changes the model behind a name (Section 6.6). Pack et al. (2024) is the only source on drift; its coefficients are behind a paywall (B.6).
+- **Gaze aversion during thinking** (B.7) is still open, now in two places (items 34 and 42).
 
-## A.9 Owner decision after drafting (GAD-T407, 22 November 2026)
+## B.9 Owner decision after drafting (GAD-T407, 22 November 2026)
 
 No chapter was redrafted. The owner's removal of the transcript read-back for spoken answers (GAD-T405, GAD-T407) changed the build after Chapters 4 and 5 were written; item 43 records what it changes, and short pointers to item 43 were added in Sections 4.7, 4.11, 5.2.1 and 5.3.1. No source was added.
 
@@ -141,9 +141,9 @@ No chapter was redrafted. The owner's removal of the transcript read-back for sp
 
 - **A reference transcript for the recognizer's error rate.** With no student check, the comparison by group of Section 5.3.1 needs another reference, such as a human listener's transcript of a sample of answers, before it can be run on spoken answers taken after 22 November 2026 (item 43).
 
-## A.11 Design lessons from the reference implementation (December 2026)
+## B.11 Design lessons from the reference implementation (December 2026)
 
-(A.10 is reserved for the drafting pass of GAD-T330, with items 44 to 50.) No source was added in this pass. A review of the build in December 2026 found eight failure modes that the comparison of requirements with code in Chapters 4 and 5 had not caught. Chapter 3 was amended (M4, M8, M9 and M12 restated; M16 and M17 added), Section 5.2.3 records the build's changes against them with Table 5.2, Section 6.8 was added and the following sections renumbered, hypotheses H2 to H5 were added to the outline of Chapter 7, and short pointers were added in Sections 4.1, 4.3.1, 4.3.3, 4.3.4 and 4.6.2. Items 51 to 57 were recorded. Every citation in the new text is to a work already in the reference list, at its recorded level. Nothing in the new text reports an observation of students: the lessons are stated as requirements, failure modes and hypotheses.
+(B.10 is reserved for the drafting pass of GAD-T330, with items 44 to 50.) No source was added in this pass. A review of the build in December 2026 found eight failure modes that the comparison of requirements with code in Chapters 4 and 5 had not caught. Chapter 3 was amended (M4, M8, M9 and M12 restated; M16 and M17 added), Section 5.2.3 records the build's changes against them with Table 5.2, Section 6.8 was added and the following sections renumbered, hypotheses H2 to H5 were added to the outline of Chapter 7, and short pointers were added in Sections 4.1, 4.3.1, 4.3.3, 4.3.4 and 4.6.2. Items 51 to 57 were recorded. Every citation in the new text is to a work already in the reference list, at its recorded level. Nothing in the new text reports an observation of students: the lessons are stated as requirements, failure modes and hypotheses.
 
 **Open items.**
 

@@ -18,7 +18,7 @@ and a confidence rating. Each ends with corrections, sources not located, and a 
 
 Their consolidated ledger is [`docs/research/references/VERIFICATION.md`](../../../docs/research/references/VERIFICATION.md).
 The verification status of every work the dissertation cites is in
-`chapters/90-appendix-verification-ledger.md` (Appendix A).
+`chapters/90-appendix-verification-ledger.md` (Appendix B).
 
 Later passes that add sources for this dissertation only (for example the measurement-theory sources
 Chapter 3 needs) add notes here, numbered `07-` onward, in the entry form below.

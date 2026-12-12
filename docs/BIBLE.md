@@ -14,7 +14,7 @@ case, that whether a synthetic Socratic examiner's evidence is fit to inform a g
 the examination more than on the capability of the models.
 
 ## 2. The product promise {#DEAS-§2}
-- A reader can check every citation: each source's verification level is recorded in Appendix A.
+- A reader can check every citation: each source's verification level is recorded in Appendix B.
 - The thesis names five conditions (wide sampling, anchored rubrics, fairness controls, blind human grading with
   reconciliation, integrity signals as context) and designs the test that would show whether a system meets them.
 - Statements about Gadfly are tied to named commits and can be checked in its code.
@@ -29,7 +29,7 @@ the examination more than on the capability of the models.
 ```
 chapters/*.md ──► scripts\export.ps1 (Dissertation.Tools) ──► MindAttic.Export ──► ePub\MindAttic\ELENCHUS-AT-SCALE\ELENCHUS-AT-SCALE V<N>.*
      │                                                    -Publish ──► exports\ + docs\elenchus-at-scale.md (Pages)
-references/ (VERIFICATION.md, UNRETRIEVED.md, research-notes/) ◄──► Appendix A ledger
+references/ (VERIFICATION.md, UNRETRIEVED.md, research-notes/) ◄──► Appendix B ledger
 ```
 ### 4.1 Files
 - `chapters/00` front matter; `01`–`08` body chapters; `80-references.md`; `90-appendix-verification-ledger.md`.
@@ -54,7 +54,7 @@ Inherits `MindAttic.HouseRules.md` by reference, and Dissertation.Tools `DESIGN.
 5. {#DEAS-LAW-5} State a weakness as a limitation rather than paper over it.
 
 ## 6. Verified state {#DEAS-§6}
-Front matter, Chapters 1–6, references (83 works) and Appendix A drafted; 41,894 body words (22 November 2026).
+Front matter, Chapters 1–6, references (83 works) and Appendix B drafted; 41,894 body words (22 November 2026).
 Chapters 7 and 8 are outlines. Extracted from Gadfly (3244fc1).
 
 ## 7. Active frontier {#DEAS-§7}
@@ -62,10 +62,10 @@ Chapters 7 and 8 are outlines. Extracted from Gadfly (3244fc1).
 
 ## 8. Quality bar {#DEAS-§8}
 A chapter is done when it is full prose (no "Status: outline" marker), every citation is in the reference list and
-Appendix A at its level, cross-references resolve, and a ledger section records the pass that wrote it.
+Appendix B at its level, cross-references resolve, and a ledger section records the pass that wrote it.
 
 ## 9. Glossary {#DEAS-§9}
 - **Elenchus** — Socratic questioning that exposes inconsistency in a respondent's beliefs.
 - **Synthetic examiner** — a system of language models that questions a student aloud and judges the answers.
 - **Gadfly** — the working exam application used as the case.
-- **Ledger** — Appendix A, the source verification and corrections record.
+- **Ledger** — Appendix B, the source verification and corrections record.
