@@ -17,7 +17,7 @@
     "speech recognition fairness"
   ],
   "sources": [ "chapters/*.md" ],
-  "outputDirectory": "D:\\Projects\\MindAttic\\ePub\\MindAttic\\ELENCHUS-AT-SCALE",
+  "outputDirectory": "exports/bundles",
   "fileBaseName": "ELENCHUS-AT-SCALE",
   "formats": [ "txt", "md", "docx", "pdf", "epub" ],
   "profile": "letter",
