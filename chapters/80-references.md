@@ -8,6 +8,8 @@ Akimov, A., & Malin, M. (2020). When old becomes new: A case study of oral exami
 
 Alessio, H. M., Malay, N. J., Maurer, K., Bailer, A. J., & Rubin, B. (2017). Examining the effect of proctoring on online test scores. *Online Learning, 21*(1). https://doi.org/10.24059/olj.v21i1.885
 
+American Educational Research Association, American Psychological Association, & National Council on Measurement in Education. (2014). *Standards for educational and psychological testing*. American Educational Research Association. https://www.testingstandards.net/open-access-files.html
+
 Barnett, S. M., & Ceci, S. J. (2002). When and where do we apply what we learn? A taxonomy for far transfer. *Psychological Bulletin, 128*(4), 612–637. https://doi.org/10.1037/0033-2909.128.4.612
 
 Benson, H. H. (1995). The dissolution of the problem of the elenchus. In C. C. W. Taylor (Ed.), *Oxford studies in ancient philosophy* (Vol. 13, pp. 45–112). Oxford University Press. https://doi.org/10.1093/oso/9780198250005.003.0004
@@ -17,6 +19,8 @@ Benson, H. H. (2000). *Socratic wisdom: The model of knowledge in Plato's early 
 Biggs, J. B., & Collis, K. F. (1982). *Evaluating the quality of learning: The SOLO taxonomy*. Academic Press.
 
 Bisra, K., Liu, Q., Nesbit, J. C., Salimi, F., & Winne, P. H. (2018). Inducing self-explanation: A meta-analysis. *Educational Psychology Review, 30*(3), 703–725. https://doi.org/10.1007/s10648-018-9434-x
+
+Bland, J. M., & Altman, D. G. (1986). Statistical methods for assessing agreement between two methods of clinical measurement. *The Lancet, 327*(8476), 307–310. https://doi.org/10.1016/S0140-6736(86)90837-8
 
 Bloom, B. S. (Ed.), Engelhart, M. D., Furst, E. J., Hill, W. H., & Krathwohl, D. R. (1956). *Taxonomy of educational objectives: The classification of educational goals. Handbook I: Cognitive domain*. David McKay.
 
@@ -40,6 +44,8 @@ Chiang, C.-H., & Lee, H.-y. (2023). Can large language models be an alternative 
 
 Coghlan, S., Miller, T., & Paterson, J. (2021). Good proctor or "Big Brother"? Ethics of online exam supervision technologies. *Philosophy & Technology, 34*(4), 1581–1606. https://doi.org/10.1007/s13347-021-00476-1
 
+Cohen, J. (1968). Weighted kappa: Nominal scale agreement provision for scaled disagreement or partial credit. *Psychological Bulletin, 70*(4), 213–220. https://doi.org/10.1037/h0026256
+
 Damphousse, K. R., Pointon, L., Upchurch, D., & Moore, R. K. (2007). *Assessing the validity of voice stress analysis tools in a jail setting* (NCJ 219031) [Report]. U.S. Department of Justice, National Institute of Justice. https://www.ojp.gov/pdffiles1/nij/grants/219031.pdf
 
 De Beer, M. (2006). Dynamic testing: Practical solutions to some concerns. *SA Journal of Industrial Psychology, 32*(4), 8–14. https://doi.org/10.4102/sajip.v32i4.245
@@ -62,6 +68,10 @@ Fox, M. C., Ericsson, K. A., & Best, R. (2011). Do procedures for verbal reporti
 
 Fuchs, D., Compton, D. L., Fuchs, L. S., Bouton, B., & Caffrey, E. (2011). The construct and predictive validity of a dynamic assessment of young children learning to read: Implications for RTI frameworks. *Journal of Learning Disabilities, 44*(4), 339–347. https://doi.org/10.1177/0022219411407864
 
+Fuchs, D., & Fuchs, L. S. (1986). Test procedure bias: A meta-analysis of examiner familiarity effects. *Review of Educational Research, 56*(2), 243–262. https://doi.org/10.3102/00346543056002243
+
+Gabbert, F., Hope, L., Luther, K., Wright, G., Ng, M., & Oxburgh, G. (2021). Exploring the use of rapport in professional information-gathering contexts by systematically mapping the evidence base. *Applied Cognitive Psychology, 35*(2), 329–341. https://doi.org/10.1002/acp.3762
+
 Giddens, C. L., Barron, K. W., Byrd-Craven, J., Clark, K. F., & Winter, A. S. (2013). Vocal indices of stress: A review. *Journal of Voice, 27*(3), 390.e21–390.e29. https://doi.org/10.1016/j.jvoice.2012.12.010
 
 Ginsburg, H. P. (1997). *Entering the child's mind: The clinical interview in psychological research and practice*. Cambridge University Press. https://doi.org/10.1017/CBO9780511527777
@@ -82,11 +92,15 @@ Huxham, M., Campbell, F., & Westwood, J. (2012). Oral versus written assessments
 
 Joughin, G. (2010). *A short guide to oral assessment*. Leeds Met Press in association with University of Wollongong. https://eprints.leedsbeckett.ac.uk/id/eprint/2804
 
+Kane, M. T. (2013). Validating the interpretations and uses of test scores. *Journal of Educational Measurement, 50*(1), 1–73. https://doi.org/10.1111/jedm.12000
+
 Karpicke, J. D., & Aue, W. R. (2015). The testing effect is alive and well with complex materials. *Educational Psychology Review, 27*(2), 317–326. https://doi.org/10.1007/s10648-015-9309-3
 
 Karpicke, J. D., & Blunt, J. R. (2011). Retrieval practice produces more learning than elaborative studying with concept mapping. *Science, 331*(6018), 772–775. https://doi.org/10.1126/science.1199327
 
 Koenecke, A., Nam, A., Lake, E., Nudell, J., Quartey, M., Mengesha, Z., Toups, C., Rickford, J. R., Jurafsky, D., & Goel, S. (2020). Racial disparities in automated speech recognition. *Proceedings of the National Academy of Sciences, 117*(14), 7684–7689. https://doi.org/10.1073/pnas.1915768117
+
+Koo, T. K., & Li, M. Y. (2016). A guideline of selecting and reporting intraclass correlation coefficients for reliability research. *Journal of Chiropractic Medicine, 15*(2), 155–163. https://doi.org/10.1016/j.jcm.2016.02.012
 
 Kortemeyer, G. (2023). Toward AI grading of student problem solutions in introductory physics: A feasibility study. *Physical Review Physics Education Research, 19*(2), 020163. https://doi.org/10.1103/PhysRevPhysEducRes.19.020163
 
@@ -95,6 +109,8 @@ Krathwohl, D. R. (2002). A revision of Bloom's taxonomy: An overview. *Theory In
 Lantolf, J. P., & Poehner, M. E. (2004). Dynamic assessment of L2 development: Bringing the past into the future. *Journal of Applied Linguistics, 1*(1), 49–72. https://doi.org/10.1558/japl.1.1.49.55872
 
 Liang, W., Yuksekgonul, M., Mao, Y., Wu, E., & Zou, J. (2023). GPT detectors are biased against non-native English writers. *Patterns, 4*(7), 100779. https://doi.org/10.1016/j.patter.2023.100779
+
+Long, M. H. (1983). Native speaker/non-native speaker conversation and the negotiation of comprehensible input. *Applied Linguistics, 4*(2), 126–141. https://doi.org/10.1093/applin/4.2.126
 
 Meadows, M., & Billington, L. (2005). *A review of the literature on marking reliability* [Report commissioned by the National Assessment Agency]. AQA Centre for Education Research and Policy.
 
@@ -134,6 +150,8 @@ Rowland, C. A. (2014). The effect of testing versus restudy on retention: A meta
 
 Sarabi Asl, S., Rashtchi, M., & Rezaie, G. (2024). The effects of interactionist versus interventionist dynamic assessment models on Iranian EFL learners' speaking sub-skills: A mixed-method study. *Asian-Pacific Journal of Second and Foreign Language Education, 9*, Article 12. https://doi.org/10.1186/s40862-023-00237-x
 
+Schegloff, E. A., Jefferson, G., & Sacks, H. (1977). The preference for self-correction in the organization of repair in conversation. *Language, 53*(2), 361–382. https://doi.org/10.2307/413107
+
 Seeskin, K. (1987). *Dialogue and discovery: A study in Socratic method*. State University of New York Press. https://doi.org/10.1515/9781438419329
 
 Semmelmann, K., & Weigelt, S. (2018). Online webcam-based eye tracking in cognitive science: A first look. *Behavior Research Methods, 50*(2), 451–465. https://doi.org/10.3758/s13428-017-0913-7
@@ -144,9 +162,13 @@ Sotiriadou, P., Logan, D., Daly, A., & Guest, R. (2020). The role of authentic a
 
 Stad, F. E., Wiedl, K. H., Vogelaar, B., Bakker, M., & Resing, W. C. M. (2019). The role of cognitive flexibility in young children's potential for learning under dynamic testing conditions. *European Journal of Psychology of Education, 34*(1), 123–146. https://doi.org/10.1007/s10212-018-0379-8
 
+Vallano, J. P., & Schreiber Compo, N. (2011). A comfortable witness is a good witness: Rapport-building and susceptibility to misinformation in an investigative mock-crime interview. *Applied Cognitive Psychology, 25*(6), 960–970. https://doi.org/10.1002/acp.1789
+
 van der Vleuten, C. P. M., Schuwirth, L. W. T., Scheele, F., Driessen, E. W., & Hodges, B. (2010). The assessment of professional competence: Building blocks for theory development. *Best Practice & Research Clinical Obstetrics and Gynaecology, 24*(6), 703–719. https://doi.org/10.1016/j.bpobgyn.2010.04.001
 
 van Gog, T., & Sweller, J. (2015). Not new, but nearly forgotten: The testing effect decreases or even disappears as the complexity of learning materials increases. *Educational Psychology Review, 27*(2), 247–264. https://doi.org/10.1007/s10648-015-9310-x
+
+Varonis, E. M., & Gass, S. (1985). Non-native/non-native conversations: A model for negotiation of meaning. *Applied Linguistics, 6*(1), 71–90. https://doi.org/10.1093/applin/6.1.71
 
 Verga, P., Hofstatter, S., Althammer, S., Su, Y., Piktus, A., Arkhangorodsky, A., Xu, M., White, N., & Lewis, P. (2024). *Replacing judges with juries: Evaluating LLM generations with a panel of diverse models* (arXiv:2404.18796) [Preprint]. arXiv. https://doi.org/10.48550/arXiv.2404.18796
 
@@ -167,3 +189,5 @@ Wolfsdorf, D. (2013). Socratic philosophizing. In J. Bussanich & N. D. Smith (Ed
 Yoder-Himes, D. R., Asif, A., Kinney, K., Brandt, T. J., Cecil, R. E., Himes, P. R., Cashon, C., Hopp, R. M. P., & Ross, E. (2022). Racial, skin tone, and sex disparities in automated proctoring software. *Frontiers in Education, 7*, 881449. https://doi.org/10.3389/feduc.2022.881449
 
 Zheng, L., Chiang, W.-L., Sheng, Y., Zhuang, S., Wu, Z., Zhuang, Y., Lin, Z., Li, Z., Li, D., Xing, E. P., Zhang, H., Gonzalez, J. E., & Stoica, I. (2023). Judging LLM-as-a-judge with MT-Bench and Chatbot Arena. In *Advances in Neural Information Processing Systems 36 (Datasets and Benchmarks Track)*. https://doi.org/10.48550/arXiv.2306.05685
+
+Zumbo, B. D. (2007). Three generations of DIF analyses: Considering where it has been, where it is now, and where it is going. *Language Assessment Quarterly, 4*(2), 223–233. https://doi.org/10.1080/15434300701375832
