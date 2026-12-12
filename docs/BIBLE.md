@@ -27,8 +27,8 @@ the examination more than on the capability of the models.
 
 ## 4. Architecture canon {#DEAS-§4}
 ```
-chapters/*.md ──► scripts\export.ps1 (Dissertation.Tools) ──► MindAttic.Export ──► ePub\MindAttic\ELENCHUS\ELENCHUS V<N>.*
-     │                                                    -Publish ──► exports\ + docs\socratic-oral-assessment.md (Pages)
+chapters/*.md ──► scripts\export.ps1 (Dissertation.Tools) ──► MindAttic.Export ──► ePub\MindAttic\ELENCHUS-AT-SCALE\ELENCHUS-AT-SCALE V<N>.*
+     │                                                    -Publish ──► exports\ + docs\elenchus-at-scale.md (Pages)
 references/ (VERIFICATION.md, UNRETRIEVED.md, research-notes/) ◄──► Appendix A ledger
 ```
 ### 4.1 Files

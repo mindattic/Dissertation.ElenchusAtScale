@@ -12,7 +12,7 @@ status: living
 ## 1. Product definition
 **Place in the ecosystem:** a writing product (`docs/ECOSYSTEM.md` §2.2), built on the scholarly-writing platform (Dissertation.Tools).
 
-*Socratic Oral Assessment by Synthetic Examiners*, subtitled *Elenchus at Scale: A Design Framework and Test Plan for Fair, Scalable Oral Examination* (working title until 1 December 2026: *Elenchus at Scale*), is a dissertation manuscript. Using Gadfly as
+*Elenchus at Scale*, subtitled *Socratic Oral Assessment by Synthetic Examiners: A Design Framework and Test Plan for Fair, Scalable Oral Examination* (the subtitle was briefly the title, 1-11 December 2026), is a dissertation manuscript. Using Gadfly as
 its case, it argues that whether a synthetic Socratic examiner's evidence is fit to inform a grade depends on five
 conditions (wide sampling across the instructor's objectives, anchored rubrics, fairness controls, blind human grading
 with reconciliation, integrity signals as context) more than on model capability, and it designs the empirical test

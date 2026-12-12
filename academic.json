@@ -8,8 +8,8 @@
   },
   "publish": {
     "directory": "exports",
-    "name": "Socratic Oral Assessment by Synthetic Examiners",
+    "name": "Elenchus at Scale",
     "formats": [ "pdf", "docx", "md" ],
-    "pages": "docs/socratic-oral-assessment.md"
+    "pages": "docs/elenchus-at-scale.md"
   }
 }

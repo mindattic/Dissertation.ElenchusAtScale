@@ -1,8 +1,8 @@
-# Socratic Oral Assessment by Synthetic Examiners
+# Elenchus at Scale
 
-*Elenchus at Scale: A Design Framework and Test Plan for Fair, Scalable Oral Examination*
+*Socratic Oral Assessment by Synthetic Examiners: A Design Framework and Test Plan for Fair, Scalable Oral Examination*
 
-**Also known as:** *Elenchus at Scale* and *Elenchus at Scale: Socratic Oral Assessment by Synthetic Examiners*, the working titles until 1 December 2026 (DEAS-T44). The repo keeps the name `Dissertation.ElenchusAtScale`; earlier exports were `exports/Elenchus at Scale.*` and the Pages article was `docs/elenchus-at-scale.md`.
+**Also known as:** *Socratic Oral Assessment by Synthetic Examiners*, this subtitle's short-lived run as the main title (1-11 December 2026, DEAS-T44, reverted DEAS-T50). The title is `Elenchus at Scale` throughout, matching the repo `Dissertation.ElenchusAtScale`; so are its exports, `exports/Elenchus at Scale.*` and the Pages article `docs/elenchus-at-scale.md`.
 
 **Author:** MindAttic.
 **Status:** Working draft (in progress). 41,894 words of body text across eight chapters (46,989 with the front matter and Appendix A; the reference list, about 2,400 more, is not counted). Chapters 7 and 8 are still early drafts. Citations are APA 7, with verification levels recorded in Appendix A. (Word counts: whitespace-separated words in the committed `chapters/*.md`, with LaTeX math, code blocks, comments and link targets removed; body is chapters 01 to 08, the total adds the front matter and Appendix A, and neither includes `80-references.md`. Counted 22 November 2026.)
@@ -40,7 +40,7 @@ Export, publish, word-count, scaffolding, verification-ledger and research-note 
 
 ```powershell
 powershell -File scripts\export.ps1                 # export (MindAttic.Export, configured by export.json)
-powershell -File scripts\export.ps1 -Publish         # also copy the newest bundle into exports\ and docs\socratic-oral-assessment.md
+powershell -File scripts\export.ps1 -Publish         # also copy the newest bundle into exports\ and docs\elenchus-at-scale.md
 powershell -File ..\Dissertation.Tools\scripts\Measure-Words.ps1 -ProjectRoot .
 ```
 
