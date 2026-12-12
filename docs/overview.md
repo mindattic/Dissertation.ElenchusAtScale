@@ -5,7 +5,7 @@
 **Also known as:** *Socratic Oral Assessment by Synthetic Examiners*, this subtitle's short-lived run as the main title (1-11 December 2026, DEAS-T44, reverted DEAS-T50). The title is `Elenchus at Scale` throughout, matching the repo `Dissertation.ElenchusAtScale`; so are its exports, `exports/Elenchus at Scale.*` and the Pages article `docs/elenchus-at-scale.md`.
 
 **Author:** MindAttic.
-**Status:** Working draft (in progress). 41,894 words of body text across eight chapters (46,989 with the front matter and Appendix B; the reference list, about 2,400 more, is not counted). Chapters 7 and 8 are still early drafts. Citations are APA 7, with verification levels recorded in Appendix B. (Word counts: whitespace-separated words in the committed `chapters/*.md`, with LaTeX math, code blocks, comments and link targets removed; body is chapters 01 to 08, the total adds the front matter and Appendix B, and neither includes `80-references.md`. Counted 22 November 2026.)
+**Status:** Working draft (in progress). 52,933 words of body text across eight chapters (61,642 with the front matter and Appendices A and B; the reference list, about 2,900 more, is not counted). Chapters 7 and 8 are still early drafts. Citations are APA 7, with verification levels recorded in Appendix B. (Word counts: whitespace-separated words in the committed `chapters/*.md`, with LaTeX math, code blocks, comments and link targets removed; body is chapters 01 to 08, the total adds the front matter and Appendices A and B, and neither includes `80-references.md`. Counted 11 December 2026.)
 
 ## Thesis in one paragraph
 
