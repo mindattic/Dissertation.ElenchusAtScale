@@ -157,7 +157,7 @@ No chapter was redrafted. The owner's removal of the transcript read-back for sp
 
 - **Register.** No source in the ledger compares conversational and formal registers in oral examination, or measures leakage by register. Search for literature on interviewer register and rapport in clinical or research interviews (Ginsburg, 1997, is the nearest work cited) before Chapter 7 states a margin for H2.
 - **Repair in second-language speech.** The suggestion that second-language speakers request repetition more often is stated in Section 5.3.1 only as a possibility. Locate evidence or keep it as one.
-- **Commit.** Section 5.2.3 describes changes committed on the build's main line by 9 December 2026 (the last identified in Appendix A), with the check of panel strength still in progress. Record the version at which that lands, and check the section against it.
+- **Commit.** Section 5.2.3 describes changes made to the build by 9 December 2026 (the last identified in Appendix A), with the check of panel strength still in progress. Record the version at which that lands, and check the section against it.
 - **Move fidelity.** In the conversational register the build records the planned move, not the move asked (Section 5.3.3). Re-check when a classification of the asked move lands.
 - **Grading paused.** The dialogue-order grader and its challenge criterion were built before the owner paused grading work; neither has been run through the calibration of Section 5.4.1.
 
