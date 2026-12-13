@@ -34,7 +34,7 @@ checked against it. The rest of the work was not read.
 | Joughin (1998), "Dimensions of oral assessment" | The six dimensions, from Joughin's 2010 restatement | 2.4.1 | *Assessment & Evaluation in Higher Education* 23(4) |
 | Biggs & Collis (1982), *Evaluating the quality of learning* | Record only; the distinction is used as commonly described | 2.7.1 | Academic Press |
 
-## 5. Read only at the abstract level, and relied on heavily (4)
+## 5. Read only at the abstract level, and relied on heavily (6)
 
 | Work | What was checked | Cited in | Copy to get |
 |---|---|---|---|
@@ -42,3 +42,5 @@ checked against it. The rest of the work was not read.
 | Koenecke et al. (2020) | PubMed abstract: error rates by speaker group | 2.5.2 | *PNAS* 117(14) (open access) |
 | Huxham et al. (2012) | ERIC abstract | 2.4.4 | *Assessment & Evaluation in Higher Education* 37(1) |
 | Fox, Ericsson & Best (2011) | Europe PMC abstract | 2.3.2 | *Psychological Bulletin* 137(2) |
+| Glenberg, Schroeder & Robertson (1998) | Europe PMC abstract (Springer page needs sign-in) | 2.10.2, 4.8.2, 5.7.3 | *Memory & Cognition* 26(4) |
+| Doherty-Sneddon & Phelps (2005) | Europe PMC abstract (Springer page needs sign-in) | 2.10.2, 4.8.2, 5.7.3 | *Memory & Cognition* 33(4) |

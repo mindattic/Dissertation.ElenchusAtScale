@@ -17,6 +17,7 @@ and a confidence rating. Each ends with corrections, sources not located, and a 
 | [06-integrity-proctoring-gaze-voice.md](https://github.com/mindattic/Gadfly/blob/main/docs/research/06-integrity-proctoring-gaze-voice.md) | Proctoring; detectors; gaze; voice stress; the AI Act's emotion-recognition ban | 2.10, 2.11 |
 | [07-measurement-theory.md](07-measurement-theory.md) | Item selection by information, the DINA model, sequential tests, generalizability theory (added 11 December 2026) | 3.1, 3.2, 3.5, 3.7 |
 | [08-test-design-and-interviewing.md](08-test-design-and-interviewing.md) | Validity argument, agreement statistics, DIF, rapport, conversational repair (added 11 December 2026) | 7.1 to 7.6 |
+| [09-gaze-aversion.md](09-gaze-aversion.md) | Gaze aversion during thinking: difficulty, development, culture (added 13 December 2026) | 2.10.2, 4.8.2, 5.7.3 |
 
 Their consolidated ledger is [`docs/research/references/VERIFICATION.md`](https://github.com/mindattic/Gadfly/blob/main/docs/research/references/VERIFICATION.md).
 The verification status of every work the dissertation cites is in
