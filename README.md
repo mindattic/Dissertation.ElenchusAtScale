@@ -1,5 +1,9 @@
 # Elenchus at Scale
 
+<!-- mindattic:showcase -->
+**[&#9654; Watch the tour and see screenshots on mindattic.com](https://mindattic.com/projects/dissertation-elenchusatscale/)**
+<!-- /mindattic:showcase -->
+
 *Socratic Oral Assessment by Synthetic Examiners: A Design Framework and Test Plan for Fair, Scalable Oral Examination*
 
 **Also known as:** *Socratic Oral Assessment by Synthetic Examiners*, this subtitle's short-lived run as the main title (1-11 December 2026, DEAS-T44, reverted DEAS-T50). The title is `Elenchus at Scale` throughout, matching the repo `Dissertation.ElenchusAtScale`; so are its exports, `exports/Elenchus at Scale.*` and the Pages article `docs/elenchus-at-scale.md`.
