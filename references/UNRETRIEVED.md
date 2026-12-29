@@ -23,10 +23,11 @@ checked against it. The rest of the work was not read.
 | Work | What was checked | Cited in | Copy to get |
 |---|---|---|---|
 
-## 4. Named only through a secondary source, or cited at record level (6)
+## 4. Named only through a secondary source, or cited at record level (7)
 
 | Work | What was checked | Cited in | Copy to get |
 |---|---|---|---|
+| Regulation (EU) 2026/1744, amending the AI Act | Date for Annex III uses, as reported by Cuatrecasas (2026) | 2.11, 5.8.4 | *Official Journal*, L, 2026/1744 (EUR-Lex, in a browser) |
 | Vlastos (1983), "The Socratic elenchus" | Wording as quoted, with page numbers, in Wolfsdorf (2013) | 2.2.3 | *Oxford Studies in Ancient Philosophy* 1, or the revised version in Vlastos, *Socratic Studies* (1994) |
 | Poehner (2008), *Dynamic assessment* | Wording as quoted in Sarabi Asl et al. (2024) | 2.8.2 | Springer, Educational Linguistics series |
 | Williamson, Xi & Breyer (2012) | Thresholds as reported by Casabianca et al. (2023) | 2.9.3, 7.3 | *Educational Measurement: Issues and Practice* 31(1) |

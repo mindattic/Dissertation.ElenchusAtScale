@@ -18,6 +18,8 @@ and a confidence rating. Each ends with corrections, sources not located, and a 
 | [07-measurement-theory.md](07-measurement-theory.md) | Item selection by information, the DINA model, sequential tests, generalizability theory (added 11 December 2026) | 3.1, 3.2, 3.5, 3.7 |
 | [08-test-design-and-interviewing.md](08-test-design-and-interviewing.md) | Validity argument, agreement statistics, DIF, rapport, conversational repair (added 11 December 2026) | 7.1 to 7.6 |
 | [09-gaze-aversion.md](09-gaze-aversion.md) | Gaze aversion during thinking: difficulty, development, culture (added 13 December 2026) | 2.10.2, 4.8.2, 5.7.3 |
+| [10-repair-in-oral-proficiency-interviews.md](10-repair-in-oral-proficiency-interviews.md) | Who asks for repair in a standardized speaking test, and how often by score (added 21 December 2026) | 5.3.1, 7.1 |
+| [11-language-model-oral-examiners.md](11-language-model-oral-examiners.md) | Examinations conducted or graded by language models; the amended date of the AI Act's high-risk rules (added 29 December 2026) | 1.3, 1.6, 2.9.5, 2.11, 2.12, 5.3.4, 5.5, 5.8.4, 6.2, 6.6, 6.9, 7.1, 7.3.1 |
 
 Their consolidated ledger is [`docs/research/references/VERIFICATION.md`](https://github.com/mindattic/Gadfly/blob/main/docs/research/references/VERIFICATION.md).
 The verification status of every work the dissertation cites is in

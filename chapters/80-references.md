@@ -14,6 +14,8 @@ Armitage, P., McPherson, C. K., & Rowe, B. C. (1969). Repeated significance test
 
 Barnett, S. M., & Ceci, S. J. (2002). When and where do we apply what we learn? A taxonomy for far transfer. *Psychological Bulletin, 128*(4), 612–637. https://doi.org/10.1037/0033-2909.128.4.612
 
+Bauer, J., Shingjergji, K., & Härmä, A. (2026). ACA-Bot: Evaluating pedagogical dialogue generation in a spoken LLM-based oral examiner. In *Proceedings of the 19th International Natural Language Generation Conference: Long Papers* (pp. 1290–1315). Association for Computational Linguistics. https://aclanthology.org/2026.inlg-long.73/
+
 Benson, H. H. (1995). The dissolution of the problem of the elenchus. In C. C. W. Taylor (Ed.), *Oxford studies in ancient philosophy* (Vol. 13, pp. 45–112). Oxford University Press. https://doi.org/10.1093/oso/9780198250005.003.0004
 
 Benson, H. H. (2000). *Socratic wisdom: The model of knowledge in Plato's early dialogues*. Oxford University Press. https://doi.org/10.1093/oso/9780195129182.001.0001
@@ -40,6 +42,8 @@ Caffrey, E., Fuchs, D., & Fuchs, L. S. (2008). The predictive validity of dynami
 
 Casabianca, J. M., McCaffrey, D. F., Johnson, M. S., Ricker-Pedley, K. L., Rotou, O., & Martineau, J. (2023). *Exploration of the proportional reduction in mean-squared error for evaluating automated scores* (ETS Research Memorandum RM-23-01). ETS. https://www.ets.org/Media/Research/pdf/RM-23-01.pdf
 
+Challen, G., & Zilles, C. (2026). *Scalable conversational assessment: Chat-based exams with a two-agent LLM pipeline* (arXiv:2611.17220) [Preprint]. arXiv. https://arxiv.org/abs/2611.17220
+
 Chaloner, K., & Verdinelli, I. (1995). Bayesian experimental design: A review. *Statistical Science, 10*(3), 273–304. https://doi.org/10.1214/ss/1177009939
 
 Chi, M. T. H., Bassok, M., Lewis, M. W., Reimann, P., & Glaser, R. (1989). Self-explanations: How students study and use examples in learning to solve problems. *Cognitive Science, 13*(2), 145–182. https://doi.org/10.1207/s15516709cog1302_1
@@ -53,6 +57,8 @@ Chiang, C.-H., & Lee, H.-y. (2023). Can large language models be an alternative 
 Coghlan, S., Miller, T., & Paterson, J. (2021). Good proctor or "Big Brother"? Ethics of online exam supervision technologies. *Philosophy & Technology, 34*(4), 1581–1606. https://doi.org/10.1007/s13347-021-00476-1
 
 Cohen, J. (1968). Weighted kappa: Nominal scale agreement provision for scaled disagreement or partial credit. *Psychological Bulletin, 70*(4), 213–220. https://doi.org/10.1037/h0026256
+
+Cuatrecasas. (2026, July 24). *Digital Omnibus on AI has been published*. https://www.cuatrecasas.com/en/global/intellectual-property/art/digital-omnibus-ai-has-been-published
 
 Damphousse, K. R., Pointon, L., Upchurch, D., & Moore, R. K. (2007). *Assessing the validity of voice stress analysis tools in a jail setting* (NCJ 219031) [Report]. U.S. Department of Justice, National Institute of Justice. https://www.ojp.gov/pdffiles1/nij/grants/219031.pdf
 
@@ -103,6 +109,8 @@ Henkel, O., Hills, L., Roberts, B., & McGrane, J. (2023). *Can LLMs grade short-
 Horwitz, E. K., Horwitz, M. B., & Cope, J. (1986). Foreign language classroom anxiety. *The Modern Language Journal, 70*(2), 125–132. https://doi.org/10.1111/j.1540-4781.1986.tb05256.x
 
 Huxham, M., Campbell, F., & Westwood, J. (2012). Oral versus written assessments: A test of student performance and attitudes. *Assessment & Evaluation in Higher Education, 37*(1), 125–136. https://doi.org/10.1080/02602938.2010.515012
+
+Ipeirotis, P., & Rizakos, K. (2026). Scalable and personalized oral assessments using voice AI. *Communications of the ACM, 69*(11), 42–51. https://doi.org/10.1145/3831714
 
 Joughin, G. (2010). *A short guide to oral assessment*. Leeds Met Press in association with University of Wollongong. https://eprints.leedsbeckett.ac.uk/id/eprint/2804
 
@@ -172,9 +180,13 @@ Sarabi Asl, S., Rashtchi, M., & Rezaie, G. (2024). The effects of interactionist
 
 Schegloff, E. A., Jefferson, G., & Sacks, H. (1977). The preference for self-correction in the organization of repair in conversation. *Language, 53*(2), 361–382. https://doi.org/10.2307/413107
 
+Seedhouse, P. (2012). What kind of interaction receives high and low ratings in oral proficiency interviews? *English Profile Journal, 3*, Article e2. https://doi.org/10.1017/S2041536212000025
+
 Seeskin, K. (1987). *Dialogue and discovery: A study in Socratic method*. State University of New York Press. https://doi.org/10.1515/9781438419329
 
 Semmelmann, K., & Weigelt, S. (2018). Online webcam-based eye tracking in cognitive science: A first look. *Behavior Research Methods, 50*(2), 451–465. https://doi.org/10.3758/s13428-017-0913-7
+
+Shakur, A. H., Holcomb, M. J., Hein, D., Kang, S., Dalton, T. O., Campbell, K. K., Scott, D. J., & Jamieson, A. R. (2024). *Large language models for medical OSCE assessment: A novel approach to transcript analysis* (arXiv:2410.12858) [Preprint]. arXiv. https://doi.org/10.48550/arXiv.2410.12858
 
 Shermis, M. D. (2014). State-of-the-art automated essay scoring: Competition, results, and future directions from a United States demonstration. *Assessing Writing, 20*, 53–76. https://doi.org/10.1016/j.asw.2013.04.001
 
